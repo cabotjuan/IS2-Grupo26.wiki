@@ -4,17 +4,17 @@ Home Switch Home
 
 ***
 
-## _Ingeniería de Software II - 2019 _
+## _Ingeniería de Software II - 2019 
 
-## _Grupo 26_
+ _Grupo 26_
 
-## _Integrantes:_
-## _Cabot Juan Andres_
-## _Oliveras Ailen_
-## _Ruiz Daiana Florencia_
+ _Integrantes:_
+ _Cabot Juan Andres_
+ _Oliveras Ailen_
+ _Ruiz Daiana Florencia_
 
 ***
 
-**Universidad Nacional de la Plata - **
+**Universidad Nacional de la Plata **
 **Facultad de Informatica**
 **Año 2019**
