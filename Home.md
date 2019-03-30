@@ -9,8 +9,8 @@
  _Grupo 26_
 
  _Integrantes:_
- _Cabot Juan Andres_
- _Oliveras Ailen_
+ _Cabot Juan Andres | _
+ _Oliveras Ailen| _
  _Ruiz Daiana Florencia_
 
 ***
