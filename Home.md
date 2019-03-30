@@ -4,7 +4,7 @@ Home Switch Home
 
 ***
 
-## _Ingeniería de Software II - 2019 
+## Ingeniería de Software II - 2019 
 
  _Grupo 26_
 
@@ -15,6 +15,6 @@ Home Switch Home
 
 ***
 
-**Universidad Nacional de la Plata **
-**Facultad de Informatica**
-**Año 2019**
+Universidad Nacional de la Plata
+Facultad de Informatica
+Año 2019
