@@ -1,5 +1,5 @@
 ![](https://imgur.com/lvBg3ed)
-
+[Imgur](https://i.imgur.com/lvBg3ed.png)
 [Descargar Documentacion SRS y Entrevistas](https://mega.nz/#!rVcAiK7T!4Dx72nZVccBF5womLSvTFm6C6w0PA9PL5TAIbqubXnI)
 
 ***
@@ -9,9 +9,9 @@
  _Grupo 26_
 
  _Integrantes:_
- _Cabot Juan Andres | _
- _Oliveras Ailen| _
- _Ruiz Daiana Florencia_
+ Cabot Juan Andres | 
+ Oliveras Ailen| 
+ Ruiz Daiana Florencia
 
 ***
 
